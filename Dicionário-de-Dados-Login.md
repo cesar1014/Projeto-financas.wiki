@@ -7,7 +7,7 @@
 | ID         | int               | Identificador único do usuário    | Chave primária, Auto-incremento             | 1                       |
 | usuario    | string            | Nome de usuário                   | Único, Não nulo, Máx. 50 caracteres         | "Thiago"             |
 | senha      | string            | Senha do usuário (hash SHA256)    | Não nulo, Máx. 64 caracteres                | "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd3" |
-| saldo      | decimal(18, 2)    | Saldo financeiro do usuário       | Não nulo, Valor inicial 0.00                | 0               |
+| saldo      | decimal    | Saldo financeiro do usuário       | Não nulo, Valor inicial 0.00                | 0               |
 
 ### Descrições Detalhadas
 
@@ -37,7 +37,7 @@
 - **Exemplo:** "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd3"
 
 #### saldo
-- **Tipo:** decimal(18, 2)
+- **Tipo:** decimal
 - **Descrição:** Saldo financeiro do usuário.
 - **Restrições:** 
   - Não nulo: O campo não pode ser deixado vazio.
