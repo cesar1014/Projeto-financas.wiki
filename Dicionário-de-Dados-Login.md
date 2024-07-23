@@ -1,5 +1,14 @@
 ## Dicionário de Dados
 
+### Tabela: Usuario
+
+| Campo     | Tipo         | Descrição                                   |
+|-----------|--------------|---------------------------------------------|
+| ID        | int          | Identificador único do usuário.             |
+| usuario   | string       | Nome de usuário.                            |
+| senha     | string       | Senha do usuário armazenada em hash SHA256. |
+| saldo     | decimal      | Saldo do usuário.                           |
+
 ### Classe: FormLogin
 
 | Propriedade    | Tipo           | Descrição                                                 |
