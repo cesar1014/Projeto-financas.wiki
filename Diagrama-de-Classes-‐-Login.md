@@ -1,6 +1,8 @@
 
-## Descrição do Diagrama de Classes
 
+![WhatsApp Image 2024-07-22 at 13 44 45](https://github.com/user-attachments/assets/91eba650-8c36-41a6-9a33-42109a2318dc)
+
+## Descrição do Diagrama de Classes
 Este diagrama oferece uma visão estruturada e detalhada das principais classes do login, destacando como elas se inter-relacionam. Isso é essencial para entender o fluxo de dados e a lógica de negócios implementada, garantindo um desenvolvimento consistente e eficiente do software.
 
 ### Componentes do Diagrama:
