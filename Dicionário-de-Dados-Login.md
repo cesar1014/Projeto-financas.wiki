@@ -32,7 +32,7 @@
 | `lblBemVindo`         | `Label`             | Rótulo para exibir mensagem de boas-vindas. |
 | `btnAlterarSenha`     | `Button`            | Botão para alterar a senha.                 |
 
-### Classe: `FormRegister`
+### Classe: `FormRegistro`
 
 | Propriedade         | Tipo                | Descrição                                   |
 |---------------------|---------------------|---------------------------------------------|
@@ -49,7 +49,7 @@
 | `label2`            | `Label`             | Rótulo para "Senha".                        |
 | `label3`            | `Label`             | Rótulo para "Confirmar Senha".              |
 
-### Classe: `FormChangePassword`
+### Classe: `FormTrocaSenha`
 
 | Propriedade             | Tipo                | Descrição                                   |
 |-------------------------|---------------------|---------------------------------------------|
