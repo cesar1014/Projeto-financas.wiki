@@ -2,15 +2,15 @@
 
 ## Requisitos Funcionais (RF)
 
-**RF1** - O sistema deve permitir que o usuário faça login com nome de usuário e senha.
+#**RF1** - O sistema deve permitir que o usuário faça login com nome de usuário e senha.
 
 - **Descrição:** O usuário deve inserir suas credenciais (nome de usuário e senha) para acessar o sistema.
 
-**RF2** - O sistema deve fornecer um formulário de registro para novos usuários.
+#**RF2** - O sistema deve fornecer um formulário de registro para novos usuários.
 
 - **Descrição:** Os novos usuários devem poder se registrar inserindo um nome de usuário, senha e confirmação de senha.
 
-**RF3** - O sistema deve validar os dados de entrada durante o registro.
+#**RF3** - O sistema deve validar os dados de entrada durante o registro.
 
 - **Descrição:** O sistema deve verificar se o nome de usuário já existe e se a senha e a confirmação de senha coincidem.
 
