@@ -1,15 +1,7 @@
-# Diagrama de Classes UML
-
-## Finalidade do Diagrama de Classes
-
-Um **Diagrama de Classes UML (Unified Modeling Language)** é uma representação visual que ilustra as classes de um sistema de software e suas interações. Ele é amplamente utilizado durante a fase de design de software para:
-
-- **Visualizar a Estrutura do Sistema**: Mostra as classes, atributos, métodos e os relacionamentos entre elas, proporcionando uma visão clara e organizada da arquitetura do sistema.
-- **Planejamento e Design**: Ajuda a planejar a implementação de um projeto, fornecendo uma estrutura clara antes de escrever o código.
-- **Comunicação**: Serve como uma ferramenta de comunicação entre desenvolvedores, engenheiros de software e outras partes interessadas no projeto, garantindo que todos tenham uma compreensão comum do sistema.
-- **Documentação**: Atua como parte da documentação técnica do sistema, que pode ser referenciada durante a manutenção ou expansão do projeto.
 
 ## Descrição do Diagrama de Classes
+
+Este diagrama oferece uma visão estruturada e detalhada das principais classes do login, destacando como elas se inter-relacionam. Isso é essencial para entender o fluxo de dados e a lógica de negócios implementada, garantindo um desenvolvimento consistente e eficiente do software.
 
 ### Componentes do Diagrama:
 
@@ -77,6 +69,3 @@ Um **Diagrama de Classes UML (Unified Modeling Language)** é uma representaçã
      - `string senha`: Senha do usuário (armazenada como hash).
      - `double saldo`: Saldo associado ao usuário (possivelmente parte de uma funcionalidade financeira).
 
-### Considerações Finais
-
-Este diagrama oferece uma visão estruturada e detalhada das principais classes no seu aplicativo de login, destacando como elas se inter-relacionam. Isso é essencial para entender o fluxo de dados e a lógica de negócios implementada, garantindo um desenvolvimento consistente e eficiente do software. Se precisar de mais ajuda com qualquer parte do desenvolvimento ou esclarecimentos adicionais sobre o diagrama, não hesite em perguntar!
