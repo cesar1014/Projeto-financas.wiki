@@ -1,8 +1,8 @@
 # Requisitos do Sistema de Gerenciamento de Usuários
 
-## Requisitos Funcionais (RF)
+### Requisitos Funcionais (RF)
 
-#**RF1** - O sistema deve permitir que o usuário faça login com nome de usuário e senha.
+##**RF1** - O sistema deve permitir que o usuário faça login com nome de usuário e senha.
 
 - **Descrição:** O usuário deve inserir suas credenciais (nome de usuário e senha) para acessar o sistema.
 
