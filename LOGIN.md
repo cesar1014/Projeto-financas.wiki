@@ -6,3 +6,4 @@
 
 [Dicionário de Dados](https://github.com/cesar1014/Projeto-financas/wiki/Dicion%C3%A1rio-de-Dados-Login) para consultar o dicionário de dados do login.
 
+[Diagrama de Caso de Uso](https://github.com/cesar1014/Projeto-financas/wiki/Diagrama-de-Caso-de-Uso-%E2%80%90-Login) para consultar o dicionário de dados do login.
