@@ -26,5 +26,3 @@ A interface do usuário deve ser intuitiva e fácil de usar, com uma experiênci
 ## - RNF04 - Compatibilidade
 A aplicação deve ser compatível com os principais navegadores (Chrome, Firefox, Safari e Edge) e dispositivos (desktop, tablet e mobile).
 
-## - RNF05 - Manutenibilidade
-O código da aplicação deve ser bem estruturado e documentado, facilitando a manutenção e a adição de novas funcionalidades. Deve-se garantir que pelo menos 80% do código esteja coberto por testes unitários e documentação adequada.
