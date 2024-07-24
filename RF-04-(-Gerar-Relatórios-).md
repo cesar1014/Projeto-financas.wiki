@@ -13,6 +13,7 @@
 
 **Diagrama de Sequência - Gerar Relatórios**
 
+```mermaid
 sequenceDiagram
     participant User
     participant Form as Relatorios Form
@@ -49,4 +50,6 @@ sequenceDiagram
     Form->>DB: LoadCategories(tipo)
     DB->>Form: Retorna Categorias Filtradas
     Form->>User: Atualiza ComboBox com Categorias Filtradas
+
+```
 
