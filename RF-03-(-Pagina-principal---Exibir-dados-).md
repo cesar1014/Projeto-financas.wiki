@@ -11,6 +11,8 @@
 | **Efeitos colaterais**                              | Nenhum.                                                            |
 
 
+**Diagrama de Sequência - Criar Contato**
+
 ```mermaid
 sequenceDiagram
     participant User
