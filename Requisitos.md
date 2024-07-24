@@ -10,7 +10,7 @@ O sistema deve permitir o registro, edição e exclusão de depósitos (entradas
 Após a autenticação, a página principal deve exibir a data atual, as transações do dia e o saldo do dia. O sistema deve mostrar o valor disponível atual e permitir a visualização das transações de uma data específica quando selecionada pelo usuário.<br>
 
 ## - RF04 - Gerar Relatórios
-O sistema deve possibilitar a geração de relatórios para períodos específicos (diário, mensal, entre duas datas, últimos 30 dias, etc.). Os relatórios devem mostrar o saldo do período e todas as transações realizadas. Deve ser possível categorizar as transações e visualizar o total por categoria, com a opção de expandir categorias para ver detalhes das transações.<br>
+O sistema deve possibilitar a geração de relatórios para períodos. Os relatórios devem mostrar o saldo do período e todas as transações realizadas. Deve ser possível categorizar as transações e visualizar o total por categoria, com a opção de expandir categorias para ver detalhes das transações.<br>
 
 # Requisitos Não Funcionais do Sistema
 
