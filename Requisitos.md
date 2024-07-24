@@ -2,7 +2,7 @@
 
 ## - RF01 - Login / Autenticação
 O sistema deve permitir que o usuário crie uma senha na primeira inicialização e, nas inicializações seguintes, solicitar essa senha para acesso. Após a autenticação bem-sucedida, o usuário é redirecionado para a página principal. O sistema deve armazenar a senha de forma segura e permitir a alteração da senha pelo usuário autenticado.<br>
-[Página detalhada do requisito](RF01)
+[Página detalhada do requisito](RF 01 (Login Autenticação))
 
 ## - RF02 - Controle de Entradas e Saídas (CRUD)
 O sistema deve permitir o registro, edição e exclusão de depósitos (entradas) e despesas (saídas) na conta do usuário. Cada transação deve incluir valor, categoria, data e descrição. O usuário pode gerenciar essas transações conforme necessário.<br>
