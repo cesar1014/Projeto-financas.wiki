@@ -9,3 +9,58 @@
 | **Pré-condição**                                    | O usuário deve estar autenticado e acessando a carteira.            |
 | **Pós-condição**                                    | O registro de entrada/saída é corretamente armazenado, atualizado ou excluído, refletindo nas finanças do usuário. |
 | **Efeitos colaterais**                              | Nenhum.                                                            |
+
+
+**Diagrama de Sequência - Controle de Entrada e Saída*
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant EntradasSaidas
+    participant DataContext
+    participant TransacoesController
+
+    User->>+EntradasSaidas: Inicializa a página de Entradas e Saídas
+    EntradasSaidas->>EntradasSaidas: InitializeComponent()
+    EntradasSaidas->>EntradasSaidas: context = new DataContext()
+    EntradasSaidas->>DataContext: Obter todas as Categorias
+    DataContext-->>EntradasSaidas: Retorna lista de Categorias
+    EntradasSaidas->>EntradasSaidas: transacoesController = new TransacoesController(context)
+
+    User->>+EntradasSaidas: Evento Load da página
+    EntradasSaidas->>EntradasSaidas: CarregarCategorias()
+    EntradasSaidas->>EntradasSaidas: CarregarTransacoes()
+
+    EntradasSaidas->>DataContext: Obter Categorias Filtradas
+    DataContext-->>EntradasSaidas: Retorna Categorias Filtradas
+    EntradasSaidas->>EntradasSaidas: Atualiza ComboBoxes com Categorias
+
+    EntradasSaidas->>DataContext: Obter Transações
+    DataContext-->>EntradasSaidas: Retorna lista de Transações
+    EntradasSaidas->>EntradasSaidas: Preencher DataGridView com Transações
+
+    User->>+EntradasSaidas: Seleciona Categoria
+    EntradasSaidas->>EntradasSaidas: CarregarCategorias()
+
+    User->>+EntradasSaidas: Digita Valor
+    EntradasSaidas->>EntradasSaidas: FormatacaoMoeda(ref textBox2)
+
+    User->>+EntradasSaidas: Clica em Adicionar Transação
+    EntradasSaidas->>EntradasSaidas: Valida entrada de dados
+    alt Dados válidos
+        EntradasSaidas->>TransacoesController: Criar Transação
+        TransacoesController-->>EntradasSaidas: Confirmação de criação
+        EntradasSaidas->>EntradasSaidas: Mensagem de sucesso
+        EntradasSaidas->>EntradasSaidas: Zera campos de entrada
+        EntradasSaidas->>EntradasSaidas: CarregarTransacoes()
+    else Dados inválidos
+        EntradasSaidas->>EntradasSaidas: Exibe mensagem de erro
+    end
+
+    User->>+EntradasSaidas: Seleciona linha na DataGridView
+    EntradasSaidas->>EntradasSaidas: Preencher campos de edição com dados da linha
+
+    User->>+EntradasSaidas: Clica em Alternar Edição
+    EntradasSaidas->>EntradasSaidas: AlternarCampos()
+
+```
