@@ -11,7 +11,7 @@
 | **Efeitos colaterais**                              | Nenhum.                                                            |
 
 
-**Diagrama de Sequência - Criar Contato**
+**Diagrama de Sequência - Pagina Principal**
 
 ```mermaid
 sequenceDiagram
