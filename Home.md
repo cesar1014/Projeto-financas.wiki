@@ -1,3 +1,5 @@
+Lucas Eduardo
+
 # Documentação do Projeto: Controle Financeiro Pessoal
 
 ## Descrição do Projeto
