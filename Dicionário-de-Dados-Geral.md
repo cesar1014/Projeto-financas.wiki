@@ -1,3 +1,5 @@
+Gabriel Lucas
+
 # Dicionário 
 |Termo	             |           Descrição|
 |--------|----------|
