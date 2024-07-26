@@ -1,3 +1,5 @@
+Cesar Augusto
+
 # Diagrama de Implantação
 
 Este documento descreve o diagrama de implantação do sistema. O diagrama de implantação ilustra a arquitetura física do sistema, mostrando como os componentes de software são distribuídos entre os nodos de hardware.
