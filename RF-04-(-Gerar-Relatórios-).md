@@ -1,3 +1,5 @@
+Lucas Eduardo
+
 | RF04                                                | Gerar Relatórios                                                   |
 |-----------------------------------------------------|--------------------------------------------------------------------|
 | **Descrição**                                       | Deve ser possível gerar relatórios por período de tempo específico entre duas datas informadas. Neste relatório, exibir o saldo do período e todas as movimentações realizadas neste período. É possível categorizar as movimentações pela categoria informada, exibindo o total pela categoria ao invés de todos os itens. Neste caso, permitir expandir as categorias para ver as movimentações nestas categorias. |
