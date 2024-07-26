@@ -1,3 +1,5 @@
+Jonathan Bernardes
+
 | RF03                                                | Página Principal / Exibir Dados                                    |
 |-----------------------------------------------------|--------------------------------------------------------------------|
 | **Descrição**                                       | Após a autenticação, exibir a data atual, as movimentações do dia e o saldo do dia. Exibir sempre o valor atual disponível para o usuário. Ao selecionar uma data, exibir as movimentações daquela data. |
