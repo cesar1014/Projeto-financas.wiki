@@ -1,3 +1,5 @@
+Cesar Augusto
+
 # Diagrama de Sequência
 
 ![WhatsApp Image 2024-07-22 at 13 43 07](https://github.com/user-attachments/assets/47adacea-fdf8-4568-80f4-1fd5d7f941e6)
