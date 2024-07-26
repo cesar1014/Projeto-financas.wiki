@@ -1,3 +1,5 @@
+Lucas Eduardo
+
 # Requisitos Funcionais do Sistema
 
 ## - RF01 - Login / Autenticação
